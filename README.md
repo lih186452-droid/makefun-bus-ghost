@@ -1,8 +1,8 @@
 # You Ruined My Ghost Illusion
 
 ![Bounty](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)
-![Rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/liabcz2006-cmyk/makefun-bus-ghost/rank.svg)
-![Reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/liabcz2006-cmyk/makefun-bus-ghost/reward.svg)
+![Rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/lih186452-droid/makefun-bus-ghost/rank.svg)
+![Reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/lih186452-droid/makefun-bus-ghost/reward.svg)
 
 I’d made it six stops without anyone seeing me. Then you looked me dead in the headlights and waved.
 
