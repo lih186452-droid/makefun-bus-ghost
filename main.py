@@ -11,6 +11,10 @@ def validate_line(text):
         raise ValueError("Entry must contain 1 to 280 characters.")
     if text.splitlines() != [text]:
         raise ValueError("Entry must fit on one line.")
+    if "\t" in text:
+        raise ValueError("Entry contains a tab.")
+    if text != text.strip():
+        raise ValueError("Entry has leading or trailing whitespace.")
     if "  " in text:
         raise ValueError("Entry contains consecutive spaces.")
 
